@@ -1,0 +1,79 @@
+[
+  {
+    "applicant_ref": "SYN-001",
+    "age": 27,
+    "country": "US",
+    "visa_status": "citizen",
+    "program": "masters",
+    "requested_amount": 40000,
+    "income_verified": true,
+    "credit_score": 760,
+    "dti": 0.20
+  },
+  {
+    "applicant_ref": "SYN-002",
+    "age": 24,
+    "country": "IN",
+    "visa_status": "F-1",
+    "program": "masters",
+    "requested_amount": 35000,
+    "income_verified": true,
+    "credit_score": 610,
+    "dti": 0.22
+  },
+  {
+    "applicant_ref": "SYN-003",
+    "age": 23,
+    "country": "NG",
+    "visa_status": "F-1",
+    "program": "mba",
+    "requested_amount": 20000,
+    "income_verified": true,
+    "credit_score": null,
+    "dti": 0.15
+  },
+  {
+    "applicant_ref": "SYN-004",
+    "age": 29,
+    "country": "BR",
+    "visa_status": "J-1",
+    "program": "phd",
+    "requested_amount": 30000,
+    "income_verified": true,
+    "credit_score": 655,
+    "dti": 0.30
+  },
+  {
+    "applicant_ref": "SYN-005",
+    "age": 31,
+    "country": "US",
+    "visa_status": "permanent_resident",
+    "program": "mba",
+    "requested_amount": 50000,
+    "income_verified": true,
+    "credit_score": 720,
+    "dti": 0.52
+  },
+  {
+    "applicant_ref": "SYN-006",
+    "age": 26,
+    "country": "PH",
+    "visa_status": "expired",
+    "program": "masters",
+    "requested_amount": 28000,
+    "income_verified": true,
+    "credit_score": 700,
+    "dti": 0.25
+  },
+  {
+    "applicant_ref": "SYN-007",
+    "age": 22,
+    "country": "US",
+    "visa_status": "F-1",
+    "program": "bachelors",
+    "requested_amount": 45000,
+    "income_verified": false,
+    "credit_score": 710,
+    "dti": 0.28
+  }
+]
