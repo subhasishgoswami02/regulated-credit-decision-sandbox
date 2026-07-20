@@ -1,0 +1,26 @@
+# Risk-based pricing. Score band maps to an APR and an exposure cap.
+# Tiers are ordered high to low; the engine takes the first tier the score
+# qualifies for. Numbers are synthetic.
+
+tiers:
+  - name: A
+    min_score: 740
+    apr: 9.5
+    max_amount: 100000
+  - name: B
+    min_score: 700
+    apr: 11.5
+    max_amount: 80000
+  - name: C
+    min_score: 670
+    apr: 13.5
+    max_amount: 60000
+  - name: D
+    min_score: 640
+    apr: 15.5
+    max_amount: 40000
+
+# Thin-file applicants who clear manual review price here.
+thin_file:
+  apr: 14.5
+  max_amount: 25000

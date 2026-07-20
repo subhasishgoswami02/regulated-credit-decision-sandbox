@@ -1,0 +1,12 @@
+# Adverse-action reason codes, styled after the ECOA / Regulation B requirement
+# to give applicants the principal reasons for a decline. Text is generic and
+# synthetic, phrased the way a consumer-facing notice would read.
+
+AA01: "Credit score below the program minimum"
+AA02: "Debt-to-income ratio above the allowed maximum"
+AA03: "Income could not be verified from the information provided"
+AA04: "Residency or visa status not eligible for this program"
+AA05: "Country of study is not currently served"
+AA06: "Application was missing required information"
+AA07: "Applicant does not meet the minimum age requirement"
+AA08: "Not enrolled in an eligible degree program"

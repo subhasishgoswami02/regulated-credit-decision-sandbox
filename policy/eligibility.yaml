@@ -1,0 +1,26 @@
+# Eligibility policy. All thresholds are synthetic and illustrative.
+# Changing a value here changes the policy version hash, which every audit
+# record captures.
+
+minimum_age: 18
+
+# Synthetic list of served markets, not tied to any real lender footprint.
+served_countries: [US, CA, IN, NG, BR, PH, KE, VN]
+
+eligible_visa_statuses: [F-1, J-1, pending, citizen, permanent_resident]
+
+eligible_programs: [bachelors, masters, mba, phd]
+
+# Applicants with a score below this decline. The band just above it approves
+# only after human review rather than automatically.
+minimum_credit_score: 640
+review_credit_band: [640, 669]
+
+# Thin-file applicants (no score) are not auto-declined; they route to review.
+no_credit_history_allowed: true
+
+maximum_dti: 0.45
+review_dti_band: [0.40, 0.45]
+
+required_fields: [age, country, visa_status, program, requested_amount]
+maximum_requested_amount: 100000
